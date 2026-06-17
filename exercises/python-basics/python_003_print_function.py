@@ -1,0 +1,8 @@
+name=input("请输入你的名字：")
+age=input("请输入你的年龄：")
+goal=input("请输入你的目标：")
+print("---------")
+print(f"我的名字是：{name}")
+print(f"我的年龄是：{age}")
+print(f"我的目标是：{goal}")
+print("---------")
